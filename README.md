@@ -5,12 +5,6 @@ Doctime enables patients and doctors to manage appointments, communicate in real
 
 ---
 
-## 🌐 Live Demo
-
-- Frontend: https://vyom-doctime-frontend.onrender.com  
-- Backend API: https://vyom-doctime-backend.onrender.com  
-- Swagger API Docs: https://vyom-doctime-backend.onrender.com/swagger-ui.html  
-
 ---
 
 ## ✨ Features
@@ -126,5 +120,5 @@ Deployment: Render
 
 ## 👨‍💻 Author
 
-Vyom Jain  
-GitHub: https://github.com/Vyom1Jain
+Anmol Singh  
+GitHub: https://github.com/as4anmol

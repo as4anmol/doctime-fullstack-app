@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.List;
 @Configuration
 public class CorsConfig {
-    @Value("${app.cors.allowed-origins:http://localhost:5173,https://vyom-doctime-frontend.onrender.com}")
+    @Value("${app.cors.allowed-origins:http://localhost:5173}")
     private String allowedOrigins;
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
