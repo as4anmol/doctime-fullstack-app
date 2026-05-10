@@ -1,0 +1,50 @@
+{
+  "app": {
+    "name": "Doctime",
+    "tagline": "Your health, your time."
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email / Phone",
+    "password": "Password",
+    "forgot": "Forgot Password?",
+    "welcome": "Welcome Back",
+    "chooseRole": "Choose your role to get started",
+    "doctor": "I am a Doctor",
+    "patient": "I am a Patient",
+    "patientDesc": "Book visits, video calls, manage reports.",
+    "doctorDesc": "Manage appointments, patients and earnings."
+  },
+  "dashboard": {
+    "welcome": "Hello",
+    "appointments": "Appointments",
+    "chats": "Chats",
+    "prescriptions": "Prescriptions",
+    "patients": "Patients",
+    "earnings": "Earnings",
+    "donations": "Donations"
+  },
+  "appointments": {
+    "find": "Find a Doctor",
+    "book": "Book Appointment",
+    "upcoming": "Upcoming",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "chat": {
+    "type": "Type your message...",
+    "encrypted": "Secure chat"
+  },
+  "video": {
+    "join": "Join Call",
+    "notes": "Consultation Notes",
+    "complete": "Consultation Complete"
+  },
+  "profile": {
+    "settings": "Profile & Settings",
+    "edit": "Edit Profile",
+    "language": "Language",
+    "logout": "Log Out"
+  }
+}
